@@ -1,0 +1,214 @@
+@import "tailwindcss";
+
+/* ==============================
+   FITLIFE - PREMIUM FITNESS THEME
+================================ */
+
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #f5f5f5;
+  background: #101114;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+
+  --bg-main: #101114;
+  --bg-card: #191a1f;
+  --bg-card-hover: #222329;
+  --accent: #ed263b;
+  --accent-dark: #bd172b;
+  --text-main: #f5f5f5;
+  --text-muted: #92949e;
+  --border: #2b2c33;
+}
+
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+/* Selection */
+
+::selection {
+  background: var(--accent);
+  color: white;
+}
+
+/* Buttons */
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.25s ease;
+}
+
+/* Links */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Inputs */
+
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111216;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #41424a;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* Main page background */
+
+.bg-\[\#f7f8fc\] {
+  background: var(--bg-main) !important;
+}
+
+/* Cards */
+
+.bg-white {
+  background: var(--bg-card) !important;
+  color: var(--text-main);
+}
+
+/* Text colors */
+
+.text-slate-900,
+.text-slate-800,
+.text-slate-700 {
+  color: #f5f5f5 !important;
+}
+
+.text-slate-500,
+.text-slate-400 {
+  color: var(--text-muted) !important;
+}
+
+/* Borders */
+
+.border-slate-100,
+.border-slate-200 {
+  border-color: var(--border) !important;
+}
+
+/* Accent colors */
+
+.bg-violet-600 {
+  background: var(--accent) !important;
+}
+
+.text-violet-600,
+.text-violet-700 {
+  color: var(--accent) !important;
+}
+
+/* Hover effects */
+
+.hover\:bg-violet-50:hover {
+  background: #292026 !important;
+}
+
+.hover\:text-violet-700:hover {
+  color: #ff5365 !important;
+}
+
+/* Header */
+
+header {
+  background: #17181d !important;
+  border-color: var(--border) !important;
+}
+
+/* Sidebar */
+
+aside {
+  background: #17181d !important;
+  border-color: var(--border) !important;
+}
+
+/* Cards hover */
+
+.shadow-sm,
+.shadow-lg {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.22);
+}
+
+/* Form fields */
+
+input,
+textarea,
+select {
+  color: var(--text-main);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #777985;
+}
+
+/* Images */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Smooth page transitions */
+
+main {
+  animation: pageAppear 0.4s ease;
+}
+
+@keyframes pageAppear {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  main {
+    padding: 16px;
+  }
+}
